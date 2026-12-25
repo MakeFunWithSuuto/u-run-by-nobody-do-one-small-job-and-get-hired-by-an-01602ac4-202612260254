@@ -1,0 +1,15 @@
+{
+  "entrypoint": "main.ts",
+  "title": "Three keypad errors for a guest locked out at midnight",
+  "output": "main.ts writes one fixed UTF-8 text to /output/entry.txt; no network, no dependencies.",
+  "chars": 981,
+  "bytes": 981,
+  "parts": {
+    "company_and_product": "Latchkey, keypad locks for self-check-in cabins",
+    "job": "three error messages for a midnight arrival, max 12 words each",
+    "work_1": "polite and plain, but each one leaves the guest waiting",
+    "first_score_and_ask": "58/100, get the guest indoors tonight",
+    "work_2": "each message names the porch lockbox and where its combination is",
+    "last_score_and_word": "94/100, the guest can sleep too"
+  }
+}
